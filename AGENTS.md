@@ -1419,6 +1419,10 @@ quiet = true
 if_missing = "error"
 env = "exec"
 
+[profiles.prod]
+
+[profiles.test]
+
 [providers]
 keychain = { type = "keychain", service = "timestamp-please" }
 pass = { type = "password-store", prefix = "timestamp-please/" }
